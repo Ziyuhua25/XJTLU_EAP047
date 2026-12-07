@@ -1,7 +1,5 @@
-# EAP047 · 学术英语与小组讨论
+# EAP047
 
-## 复习示例
+Advanced English Communication and Academic Skills I
 
-讨论练习可以从一个可争论的问题开始。第一位同学用阅读材料支持立场，第二位先准确复述该立场，再解释自己同意或质疑哪一部分。最后核对两人是否引用了同一个证据却作出了不同推断。
-
-[返回 DMT 课程索引](https://github.com/Ziyuhua25/XJTLU-DMT-Study-Archive)
+[DMT course index](https://github.com/Ziyuhua25/XJTLU-DMT-Study-Archive)
